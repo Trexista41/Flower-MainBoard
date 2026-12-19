@@ -1,0 +1,9 @@
+# Jangan pernah commit binary atau file rahasia ke branch kode/docs
+*.apk
+*.exe
+*.msi
+*.jks
+*.keystore
+local.properties
+google-services.json
+.env
