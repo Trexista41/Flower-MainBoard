@@ -19,7 +19,7 @@ Flower juga dilengkapi **pemeriksa update otomatis** yang terhubung langsung ke 
 ## Panduan Setup Langkah demi Langkah
 
 1. **[Panduan Setup API Keys & Model AI](docs/setup-api-keys.md)** — Cara memasang API key (Gemini, Groq, OpenRouter, Ollama lokal, dll.) dan mengatur model utama maupun Studio.
-2. **[Panduan Setup Firebase Rumah Flower](docs/setup-firebase.md)** — Cara membuat Firebase Realtime Database gratis milik pribadi untuk sinkronisasi HP ↔ PC, mengatur Kata Sandi Owner, dan menghubungkan perangkat baru.
+2. **[Panduan Setup Firebase Flower Field](docs/setup-firebase.md)** — Cara membuat Firebase Realtime Database gratis milik pribadi untuk sinkronisasi HP ↔ PC, mengatur Kata Sandi Owner, dan menghubungkan perangkat baru.
 3. **[Panduan Flower Studio & Tools](docs/panduan-studio-tools.md)** — Cara memakai mode `Code`, `Research`, `Breakdown`, `Schedule`, memasang tool GitHub ke Studio, File Manager, Galeri, Terminal, dan Browser.
 
 ---

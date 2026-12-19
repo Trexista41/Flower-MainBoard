@@ -1,4 +1,4 @@
-# Panduan Setup Firebase Realtime Database (Rumah Flower)
+# Panduan Setup Firebase Realtime Database (Flower Field)
 
 Agar perangkat Android dan Windows Desktop kamu bisa saling terhubung lewat internet (di luar jaringan Wi-Fi lokal), Flower menggunakan **Firebase Realtime Database** milikmu sendiri sehingga data tetap privat dan kuota sepenuhnya milikmu.
 
@@ -10,7 +10,7 @@ Agar perangkat Android dan Windows Desktop kamu bisa saling terhubung lewat inte
 5. Salin **Database URL** di bagian atas halaman (contoh: `https://flower-home-default-rtdb.asia-southeast1.firebasedatabase.app`).
 
 ## Langkah 2 — Pasang di Aplikasi Flower
-1. Buka **Pengaturan → Profil & Akun (Rumah Flower)** di HP atau PC.
+1. Buka **Pengaturan → Profil & Akun (Flower Field)** di HP atau PC.
 2. Tempel URL Firebase RTDB kamu pada kolom URL Rumah, lalu klik **Simpan & Hubungkan**.
 3. Perangkat pertama yang masuk otomatis menjadi **Owner**.
 
