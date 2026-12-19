@@ -21,14 +21,22 @@ Agar perangkat Android dan Windows Desktop kamu bisa saling terhubung lewat inte
 {
   "rules": {
     "homes": {
-      ".read": true,
-      ".write": true
+      "$homeId": {
+        ".read": true,
+        ".write": true
+      }
+    },
+    "invites": {
+      "$code": {
+        ".read": true,
+        ".write": true
+      }
     }
   }
 }
 ```
 
-> **Catatan:** Node `homes` digunakan oleh mesin **Flower Field** untuk sinkronisasi perangkat, sinyal koneksi (LAN/Internet), dan handover Owner secara real-time. Pastikan kamu hanya membagikan URL database ini ke perangkat milikmu sendiri.
+> **Catatan:** Aturan di atas jauh lebih aman karena membatasi akses hanya per `$homeId` dan per `$code` undangan (daftar seluruh Field/kode tidak bisa diintip secara massal). Node `homes` dipakai untuk sinkronisasi perangkat & sinyal koneksi, sedangkan `invites` dipakai untuk fitur kode undangan perangkat baru.
 
 ---
 
